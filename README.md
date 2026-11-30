@@ -120,16 +120,6 @@ A instalação e os testes devem ser realizados em equipamentos autorizados, uti
 
 As ferramentas proprietárias de manutenção e gerenciamento da PAX não fazem parte deste repositório.
 
-## 🔒 Dependências e propriedade intelectual
-
-Este projeto utiliza componentes de terceiros, incluindo bibliotecas do ecossistema PAX.
-
-Os arquivos `NeptuneLiteApi.jar` e as bibliotecas nativas presentes em `jniLibs` permanecem sujeitos aos termos de licença de seus respectivos titulares.
-
-A inclusão dessas dependências no ambiente de desenvolvimento não representa autorização para redistribuição.
-
-Antes de disponibilizar publicamente o repositório, é necessário verificar as condições de distribuição estabelecidas pela PAX.
-
 ## 🗺️ Objetivo
 
 O objetivo é desenvolver e documentar uma integração Android com o hardware de impressão térmica dos terminais PAX, mantendo uma estrutura de código organizada e de fácil manutenção.
