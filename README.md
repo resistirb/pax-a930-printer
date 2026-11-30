@@ -99,12 +99,3 @@ Não remova `app/src/`, `app/libs/`, `app/src/main/jniLibs/`, `gradle/wrapper/`,
 - **Instalação bloqueada:** verifique permissões e compatibilidade com o administrador do terminal e o suporte autorizado. Não desative proteções nem altere configurações de segurança.
 - **Impressão falha:** confirme que o serviço Neptune está disponível nessa versão do PayDroid e que o papel está corretamente instalado.
 
-## Estado do projeto
-
-Registre aqui as versões realmente testadas:
-
-- Modelo: PAX A930
-- Versão do PayDroid: preencher após conferir no terminal
-- Versão do Neptune SDK: preencher após conferir o SDK
-- Versão do Java/JDK: preencher após `java -version`
-- Último teste de impressão: preencher com a data e o resultado
