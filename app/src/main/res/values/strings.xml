@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Moderninha Print</string>
+    <string name="choose_gallery">🖼️ Galeria</string>
+    <string name="take_photo">📷 Câmera</string>
+    <string name="print_now">🖨️ IMPRIMIR NA BOBINA</string>
+    <string name="invert_colors">Inverter cores (negativo)</string>
+    <string name="contrast">Contraste</string>
+    <string name="brightness">Brilho</string>
+    <string name="feed_paper">Avanço de papel (corte)</string>
+    <string name="density">Intensidade de queima</string>
+    <string name="ready">Selecione uma imagem para começar</string>
+</resources>
